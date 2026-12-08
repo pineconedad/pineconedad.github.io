@@ -97,7 +97,7 @@ layout: default
 {% assign projects = site.other_projects | where_exp: "project", "project.featured != false" | sort: "year" | reverse %}
 {% if projects != empty %}
 <section aria-labelledby="projects-heading">
-  <h2 id="projects-heading">Projects</h2>
+  <h2 id="projects-heading">Other Projects</h2>
   <div class="entries">
     {% for project in projects %}
       <article class="portfolio-entry{% if project.image %} entry-with-media{% endif %}">
