@@ -1,16 +1,50 @@
 <!doctype html>
 <html lang="en">
   <head>
+    {% assign profile = site.data.profile %}
+    {% capture page_title %}{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}{% endcapture %}
+    {% assign page_description = page.description | default: site.description %}
+    {% assign share_image = profile.photo | replace_first: '/assets/images/', '/assets/thumbnails/' | absolute_url %}
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page_title }}</title>
     <meta name="author" content="{{ site.name }}">
-    <meta name="description" content="{{ site.description }}">
+    <meta name="description" content="{{ page_description | escape }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="{{ page_title | escape }}">
+    <meta property="og:description" content="{{ page_description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:site_name" content="{{ site.name }}">
+    <meta property="og:image" content="{{ share_image }}">
+    <meta property="profile:first_name" content="Wardat">
+    <meta property="profile:last_name" content="Iqbal">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ page_title | escape }}">
+    <meta name="twitter:description" content="{{ page_description | escape }}">
+    <meta name="twitter:image" content="{{ share_image }}">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.name | jsonify }},
+      "alternateName": ["Wardat Iqbal", "Wardat S. Iqbal"],
+      "url": {{ '/' | absolute_url | jsonify }},
+      "image": {{ share_image | jsonify }},
+      "jobTitle": "Researcher",
+      "worksFor": { "@type": "Organization", "name": "MIRAI Lab, University of Dhaka", "url": "https://labmirai.org/" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "BRAC University", "url": "https://www.bracu.ac.bd/" },
+      "knowsAbout": ["Natural Language Processing", "Large Language Models", "Computer Vision", "Machine Learning", "Quantum Computing"],
+      "sameAs": [{{ profile.github | jsonify }}, {{ profile.scholar | jsonify }}, {{ profile.linkedin | jsonify }}]
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   </head>
   <body>
     <main class="page">

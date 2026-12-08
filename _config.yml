@@ -1,7 +1,7 @@
 title: Wardat Shams Iqbal
 name: Wardat Shams Iqbal
-description: Computer science graduate working on machine learning, NLP, and research software.
-url: "https://pineconedad.github.io"
+description: "Wardat Shams Iqbal is a researcher at MIRAI Lab, University of Dhaka, working on NLP, LLMs, and computer vision. BSc in Computer Science, BRAC University."
+url: "https://wardatiqbal.me"
 baseurl: ""
 
 markdown: kramdown
@@ -29,3 +29,5 @@ exclude:
   - LICENSE
   - README.md
   - scripts
+  - vendor
+  - assets/images/README.md
