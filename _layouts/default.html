@@ -11,6 +11,10 @@
     <meta name="author" content="{{ site.name }}">
     <meta name="description" content="{{ page_description | escape }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+    <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+    <meta name="theme-color" content="#1772d0">
 
     <meta property="og:type" content="profile">
     <meta property="og:title" content="{{ page_title | escape }}">
@@ -36,7 +40,7 @@
       "jobTitle": "Researcher",
       "worksFor": { "@type": "Organization", "name": "MIRAI Lab, University of Dhaka", "url": "https://labmirai.org/" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "BRAC University", "url": "https://www.bracu.ac.bd/" },
-      "knowsAbout": ["Natural Language Processing", "Large Language Models", "Computer Vision", "Machine Learning", "Quantum Computing"],
+      "knowsAbout": ["Mathematics of Machine Learning", "Reinforcement Learning", "Large Language Models", "Natural Language Processing", "Quantum Computing", "Information Theory"],
       "sameAs": [{{ profile.github | jsonify }}, {{ profile.scholar | jsonify }}, {{ profile.linkedin | jsonify }}]
     }
     </script>

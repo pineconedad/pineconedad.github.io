@@ -2,16 +2,18 @@ name: Wardat Shams Iqbal
 photo: "/assets/images/profile/wardat-shams-iqbal.jpeg"
 photo_alt: "Wardat Shams Iqbal"
 bio: |-
-  I am a researcher at the [MIRAI Lab](https://labmirai.org/), University of Dhaka, working with Dr. [Md. Mamun-Or-Rashid](https://scholar.google.com/citations?hl=en&user=OUanlWAAAAAJ) on natural language processing and computer vision. I hold a BSc in Computer Science from [BRAC University](https://www.bracu.ac.bd/), Bangladesh, and I am looking for PhD positions.
+  I am a researcher at the [MIRAI Lab](https://labmirai.org/), University of Dhaka, working with Dr. [Md. Mamun-Or-Rashid](https://scholar.google.com/citations?hl=en&user=OUanlWAAAAAJ). I hold a BSc in Computer Science from [BRAC University](https://www.bracu.ac.bd/), Bangladesh, and I am looking for PhD positions.
 
-  My undergraduate thesis, supervised by Dr. [Swakkhar Shatabda](https://scholar.google.com/citations?user=2DhrWFgAAAAJ&hl=en) and Dr. [Farig Yousuf Sadeque](https://scholar.google.com/citations?user=ULNaeowAAAAJ&hl=en), studied undertrained tokens in large language models: why some vocabulary tokens stay poorly learned after full training, and how to steer models to use them without hallucinating.
+  My main interest is the applied mathematics behind learning systems: the optimization, probability, and linear algebra that make machine learning, reinforcement learning, and large language models work, and why they sometimes fail.
 
-  In computer vision, I competed in a NeurIPS 2026 competition run by the Stanford Vision and Learning Lab, using a 4B-parameter vision-language model on local GPUs. I am also working on a project with vision encoders.
+  My undergraduate thesis, supervised by Dr. [Swakkhar Shatabda](https://scholar.google.com/citations?user=2DhrWFgAAAAJ&hl=en) and Dr. [Farig Yousuf Sadeque](https://scholar.google.com/citations?user=ULNaeowAAAAJ&hl=en), studied under-trained tokens in large language models: why some vocabulary tokens stay poorly learned after full training, and how to repair them. In a controlled Qwen2.5-7B study, output-row norm rescaling repaired 604 of 711 broken tokens.
 
-  I also study quantum computing, having taken two electives on quantum circuits, algorithms, and error correction, and I am interested in theoretical problems in computer science.
+  I also competed in a NeurIPS 2026 competition run by the Stanford Vision and Learning Lab, using a 4B-parameter vision-language model on local GPUs, and I am working on a project with vision encoders.
+
+  In quantum computing, I took two electives and enjoyed circuit design most: working through the tensor-product algebra needed to make a circuit do what it should. I plan to work on information theory next.
 
 research_interests: |-
-  **Interests:** LLM interpretability and training dynamics, multilingual NLP, vision-language models, quantum computing.
+  **Interests:** mathematics of machine learning, reinforcement learning, LLMs, quantum circuits, information theory.
 
 email: "wardat.shams.iqbal@g.bracu.ac.bd"
 github: "https://github.com/pineconedad"
