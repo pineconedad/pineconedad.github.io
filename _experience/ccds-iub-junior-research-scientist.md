@@ -8,4 +8,4 @@ image_alt: "CCDS logo"
 order: 0
 ---
 
-Full-time research position. Also tutoring Python courses.
+Research assistant role, with responsibility for tutorial classes in Python courses.
