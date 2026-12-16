@@ -8,4 +8,4 @@ image_alt: "CCDS logo"
 order: 0
 ---
 
-Research assistant role, with responsibility for tutorial classes in Python courses.
+Contributing to AI research projects with CCDS faculty, from experimental design to paper writing, and tutoring undergraduate students.
