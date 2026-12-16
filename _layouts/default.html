@@ -37,8 +37,11 @@
       "alternateName": ["Wardat Iqbal", "Wardat S. Iqbal"],
       "url": {{ '/' | absolute_url | jsonify }},
       "image": {{ share_image | jsonify }},
-      "jobTitle": "Researcher",
-      "worksFor": { "@type": "Organization", "name": "MIRAI Lab, University of Dhaka", "url": "https://labmirai.org/" },
+      "jobTitle": "Junior Research Scientist",
+      "worksFor": [
+        { "@type": "Organization", "name": "Center for Computational and Data Sciences (CCDS), Independent University, Bangladesh", "url": "https://ccds.ai/" },
+        { "@type": "Organization", "name": "MIRAI Lab, University of Dhaka", "url": "https://labmirai.org/" }
+      ],
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "BRAC University", "url": "https://www.bracu.ac.bd/" },
       "knowsAbout": ["Mathematics of Machine Learning", "Reinforcement Learning", "Large Language Models", "Natural Language Processing", "Quantum Computing", "Information Theory"],
       "sameAs": [{{ profile.github | jsonify }}, {{ profile.scholar | jsonify }}, {{ profile.linkedin | jsonify }}]
