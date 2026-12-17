@@ -59,7 +59,7 @@ layout: default
 {% assign research_items = site.research | sort: "year" | reverse %}
 {% if research_items != empty %}
 <section aria-labelledby="research-heading">
-  <h2 id="research-heading">Research</h2>
+  <h2 id="research-heading">Publications</h2>
   <div class="entries">
     {% for research in research_items %}
       <article class="portfolio-entry{% if research.image %} entry-with-media{% endif %}">

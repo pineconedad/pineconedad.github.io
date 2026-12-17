@@ -8,4 +8,4 @@ image_alt: "CCDS logo"
 order: 0
 ---
 
-Contributing to AI research projects with CCDS faculty, from experimental design to paper writing, and tutoring undergraduate students.
+Contributing to research projects at CCDS and tutoring undergraduate students.
