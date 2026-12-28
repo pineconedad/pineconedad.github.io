@@ -37,7 +37,7 @@
       "alternateName": ["Wardat Iqbal", "Wardat S. Iqbal"],
       "url": {{ '/' | absolute_url | jsonify }},
       "image": {{ share_image | jsonify }},
-      "jobTitle": "Junior Research Scientist",
+      "jobTitle": "Research Assistant",
       "worksFor": [
         { "@type": "Organization", "name": "Center for Computational and Data Sciences (CCDS), Independent University, Bangladesh", "url": "https://ccds.ai/" },
         { "@type": "Organization", "name": "MIRAI Lab, University of Dhaka", "url": "https://labmirai.org/" }
@@ -55,7 +55,10 @@
   </head>
   <body>
     <main class="page">
-      {{ content }}
+      {% assign new_tab = '<a target="_blank" rel="noopener" href="' %}
+      {% assign new_tab_http = new_tab | append: 'http' %}
+      {% assign new_tab_local = new_tab | append: '/' %}
+      {{ content | replace: '<a href="http', new_tab_http | replace: '<a href="/', new_tab_local }}
     </main>
   </body>
 </html>

@@ -1,5 +1,5 @@
 ---
-title: Researcher
+title: Research Assistant (Part-time, Remote)
 organization: MIRAI Lab, University of Dhaka
 dates: "Nov 2026 - Present"
 organization_url: "https://labmirai.org/"
