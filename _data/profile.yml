@@ -8,7 +8,7 @@ bio: |-
 
   My undergraduate thesis, supervised by Dr. [Swakkhar Shatabda](https://scholar.google.com/citations?user=2DhrWFgAAAAJ&hl=en) and Dr. [Farig Yousuf Sadeque](https://scholar.google.com/citations?user=ULNaeowAAAAJ&hl=en), studied under-trained tokens in large language models: why some vocabulary tokens stay poorly learned after full training, and how to repair them. In a controlled Qwen2.5-7B study, output-row norm rescaling repaired 604 of 711 broken tokens.
 
-  I also competed in a NeurIPS 2026 competition run by the Stanford Vision and Learning Lab, using a 4B-parameter vision-language model on local GPUs, and I am working on a project with vision encoders.
+  I am also working on a project with vision encoders.
 
   In quantum computing, I took two electives and enjoyed circuit design most: working through the tensor-product algebra needed to make a circuit do what it should. I plan to work on information theory next.
 
