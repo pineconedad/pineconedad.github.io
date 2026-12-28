@@ -10,6 +10,8 @@ excerpt_separator: "\n\n"
 collections:
   research:
     output: false
+  competitions:
+    output: false
   other_projects:
     output: false
   experience:

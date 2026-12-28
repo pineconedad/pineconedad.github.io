@@ -94,6 +94,42 @@ layout: default
 </section>
 {% endif %}
 
+{% assign competitions = site.competitions | sort: "year" | reverse %}
+{% if competitions != empty %}
+<section aria-labelledby="competitions-heading">
+  <h2 id="competitions-heading">Competitions</h2>
+  <div class="entries">
+    {% for competition in competitions %}
+      <article class="portfolio-entry{% if competition.image %} entry-with-media{% endif %}">
+        {% if competition.image %}
+          {% assign thumbnail = competition.image | replace_first: '/assets/images/', '/assets/thumbnails/' %}
+          <div class="entry-media">
+            <img src="{{ thumbnail | relative_url }}" alt="{{ competition.image_alt | default: competition.title | escape }}" loading="lazy" decoding="async">
+          </div>
+        {% endif %}
+        <div class="entry-copy">
+          <h3>{{ competition.title }}</h3>
+          {% if competition.authors %}
+            <p class="authors">
+              {% for author in competition.authors %}{% if author.self %}<strong>{{ author.name }}</strong>{% else %}{{ author.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+            </p>
+          {% endif %}
+          <p class="venue">{% if competition.team %}Team {{ competition.team }}, {% endif %}<em>{{ competition.organizer }}</em>, {{ competition.year }}</p>
+          {% if competition.report or competition.results or competition.code %}
+            <p class="resource-links">
+              {% if competition.report %}<a href="{{ competition.report | escape }}"{% if competition.report_title %} title="{{ competition.report_title | escape }}"{% endif %}>report</a> /{% endif %}
+              {% if competition.results %}<a href="{{ competition.results | escape }}">results</a> /{% endif %}
+              {% if competition.code %}<a href="{{ competition.code | escape }}">code</a> /{% endif %}
+            </p>
+          {% endif %}
+          {% if competition.excerpt != empty %}<div class="entry-description">{{ competition.excerpt }}</div>{% endif %}
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
 {% assign projects = site.other_projects | where_exp: "project", "project.featured != false" | sort: "year" | reverse %}
 {% if projects != empty %}
 <section aria-labelledby="projects-heading">
