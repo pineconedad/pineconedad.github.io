@@ -1,7 +1,12 @@
 ---
 title: "QuantiPhy Challenge: Quantitative Physical Reasoning in Vision-Language Models"
 organizer: "NeurIPS 2026 Competition, Stanford Vision and Learning Lab"
+team: "WaWa"
 year: 2026
+authors:
+  - name: T.M Wasif Ishmam
+  - name: Wardat Shams Iqbal
+    self: true
 order: 2
 image: "/assets/images/competitions/quantiphy-task.png"
 image_alt: "Illustration of the QuantiPhy task: estimating the size, velocity, and acceleration of a moving object from video"
