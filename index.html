@@ -94,7 +94,7 @@ layout: default
 </section>
 {% endif %}
 
-{% assign competitions = site.competitions | sort: "year" | reverse %}
+{% assign competitions = site.competitions | sort: "order" %}
 {% if competitions != empty %}
 <section aria-labelledby="competitions-heading">
   <h2 id="competitions-heading">Competitions</h2>
@@ -114,11 +114,12 @@ layout: default
               {% for author in competition.authors %}{% if author.self %}<strong>{{ author.name }}</strong>{% else %}{{ author.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
             </p>
           {% endif %}
-          <p class="venue">{% if competition.team %}Team {{ competition.team }}, {% endif %}<em>{{ competition.organizer }}</em>, {{ competition.year }}</p>
-          {% if competition.report or competition.results or competition.code %}
+          <p class="venue">{% if competition.team %}Team {{ competition.team }}, {% endif %}<em>{{ competition.organizer }}</em>{% unless competition.organizer contains competition.year %}, {{ competition.year }}{% endunless %}</p>
+          {% if competition.report or competition.results or competition.website or competition.code %}
             <p class="resource-links">
               {% if competition.report %}<a href="{{ competition.report | escape }}"{% if competition.report_title %} title="{{ competition.report_title | escape }}"{% endif %}>report</a> /{% endif %}
               {% if competition.results %}<a href="{{ competition.results | escape }}">results</a> /{% endif %}
+              {% if competition.website %}<a href="{{ competition.website | escape }}">website</a> /{% endif %}
               {% if competition.code %}<a href="{{ competition.code | escape }}">code</a> /{% endif %}
             </p>
           {% endif %}
