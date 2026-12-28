@@ -1,6 +1,6 @@
 ---
 title: Undergraduate Teaching Assistant / Student Tutor
-organization: BRAC University CSE
+organization: CSE Department, BRAC University
 dates: "Feb 2025 - Jan 2026; Jul - Sep 2026"
 organization_url: "https://www.bracu.ac.bd/academics/departments/computer-science-and-engineering"
 image: "/assets/images/experience/bracu_logo_12-0-2022.png"
